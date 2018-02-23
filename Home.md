@@ -1,0 +1,21 @@
+Welcome to the gmailieer wiki!
+
+
+
+Please refer to the [Readme](https://github.com/gauteh/gmailieer#gmailieer) for general instructions on installation and usage.
+
+
+
+## Initial synchronization time
+
+Initial synchronization of your messages can [take a long time](https://github.com/gauteh/gmailieer/issues/40), later synchronizations only pulls the changed messages - and only downloads metadata if the message content already exists. Several factors influence the download speed when you sync your entire account:
+
+* API key limits cause GMail to throttle the connection, you might want to [try your own API key](https://github.com/gauteh/gmailieer#using-your-own-api-key).
+* Your personal account has limits which will severely throttle your connection if you try to duplicate it several times (e.g. if you have experimented with IMAP and several tries with gmi). (You can wait a day or two and try again).
+* The connection is likely to be somewhat throttled anyway with large amount of messages
+
+Here is a table of user-reports of initial synchronization times as a function of messages. __Please add your own experience__:
+
+| Number of messages | Size of mailbox | Full synchronization time | Full GMI sync last few days | Full IMAP sync performed last few days | Own API key | Notes | Source and date
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|   160.000  | 12 GB | 2 hours | No | No | No | | [#40/2018-02-22](https://github.com/gauteh/gmailieer/issues/40#issuecomment-367694314) |
