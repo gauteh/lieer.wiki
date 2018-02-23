@@ -12,7 +12,7 @@ Initial synchronization of your messages can [take a long time](https://github.c
 
 * API key limits cause GMail to throttle the connection, you might want to [try your own API key](https://github.com/gauteh/gmailieer#using-your-own-api-key).
 * Your [personal account has limits](https://support.google.com/a/answer/1071518) which will block or severely throttle your connection if you try to duplicate it several times (maximum ca 3 times per month) (e.g. if you have experimented with IMAP and several tries with gmi). (You can wait a day or two and try again).
-* The connection is likely to be somewhat throttled anyway with large amount of messages
+* The sync is likely to be throttled with large amounts of messages
 
 Here is a table of user-reports of initial synchronization times as a function of messages. __Please add your own experience__:
 
