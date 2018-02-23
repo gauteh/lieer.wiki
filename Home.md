@@ -19,3 +19,4 @@ Here is a table of user-reports of initial synchronization times as a function o
 | Number of messages | Size of mailbox | Full synchronization time | Full GMI sync last few days | Full IMAP sync performed last few days | Own API key | Notes | Source and date
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |   160.000  | 12 GB | 2 hours | No | No | No | | [#40/2018-02-22](https://github.com/gauteh/gmailieer/issues/40#issuecomment-367694314) |
+|       659  | 87 MB | 1:08 minutes | No | No | No | | test-account (@gauteh) (2018-02-23) |
