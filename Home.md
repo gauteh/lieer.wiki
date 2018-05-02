@@ -20,3 +20,4 @@ Here is a table of user-reports of initial synchronization times as a function o
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |   160.000  | 12 GB | 2 hours | No | No | No | | [#40/2018-02-22](https://github.com/gauteh/gmailieer/issues/40#issuecomment-367694314) |
 |       659  | 87 MB | 1:08 minutes | No | No | No | | test-account (@gauteh) (2018-02-23) |
+|   150.000  | 10 GB | ~7 days | No | N/A | No | | [#40/2018-04-13](https://github.com/gauteh/gmailieer/issues/40#issuecomment-381087751) |
