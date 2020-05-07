@@ -1,0 +1,19 @@
+To use Lieer with notmuch+[GNU Emacs](https://www.gnu.org/software/emacs/), start by following the general installation and configuration instructions. Then see below.
+
+Feel free to edit this page and add any further customizations, tips and tricks that you use.
+
+## Send emails with GNU Emacs
+
+You can use the lieer as a stand-in for `sendmail` from GNU Emacs, which will allow you to send emails from notmuch as if they were sent directly from your GMail account. Add this to your [init file](https://www.gnu.org/software/emacs/manual/html_node/emacs/Init-File.html) (update file names to match your setup):
+
+``` emacs-lisp
+  (setq sendmail-program (expand-file-name "~/path/to/gmi"))
+  (setq message-sendmail-extra-arguments `("send" "--quiet" "-C" "~/.mail/account.gmail"))
+```
+
+Since your emails will be saved automatically on GMail when sending them with Lieer, you will likely want to turn off saving local copies of outgoing mail. Add this to your init file:
+
+```
+  ;; Optional: Don't save outgoing mail locally.
+  (setq notmuch-fcc-dirs nil)
+```
