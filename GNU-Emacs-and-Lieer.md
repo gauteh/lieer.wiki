@@ -13,7 +13,7 @@ You can use the lieer as a stand-in for `sendmail` from GNU Emacs, which will al
 
 Note that the `--quiet` argument is necessary because Lieer is verbose by default, and Emacs correctly treats any output from `sendmail` as an error.
 
-Since your emails will be saved automatically on GMail when sending them with Lieer, you will likely want to turn off saving local copies of outgoing mail. Add this to your init file:
+Since your emails will be saved automatically on GMail when sending them with Lieer, you will likely want to turn off saving local copies of outgoing mail. To do this, add the following to your init file:
 
 ```
   ;; Optional: Don't save outgoing mail locally.
