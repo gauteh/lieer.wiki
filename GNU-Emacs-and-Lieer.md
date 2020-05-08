@@ -8,7 +8,7 @@ You can use the lieer as a stand-in for `sendmail` from GNU Emacs, which will al
 
 ``` emacs-lisp
   (setq sendmail-program (expand-file-name "~/path/to/gmi"))
-  (setq message-sendmail-extra-arguments `("send" "--quiet" "-C" "~/.mail/account.gmail"))
+  (setq message-sendmail-extra-arguments '("send" "--quiet" "-C" "~/.mail/account.gmail"))
 ```
 
 Since your emails will be saved automatically on GMail when sending them with Lieer, you will likely want to turn off saving local copies of outgoing mail. Add this to your init file:
