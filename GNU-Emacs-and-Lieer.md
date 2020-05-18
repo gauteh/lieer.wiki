@@ -8,7 +8,7 @@ You can use the lieer as a stand-in for `sendmail` from GNU Emacs, which will al
 
 ``` emacs-lisp
   (setq sendmail-program "gmi")
-  (setq message-sendmail-extra-arguments '("send" "--quiet" "-C" "~/.mail/account.gmail"))
+  (setq message-sendmail-extra-arguments '("send" "--quiet" "-t" "-C" "~/.mail/account.gmail"))
 ```
 
 Note that the `--quiet` argument is necessary because Lieer is verbose by default, and Emacs correctly treats any output from `sendmail` as an error.
