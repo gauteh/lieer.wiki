@@ -25,3 +25,13 @@ If the `gmi` executable is not in your `PATH`, Emacs will be unable to find it. 
 ``` emacs-lisp
   (setq sendmail-program (expand-file-name "~/path/to/gmi"))
 ```
+
+If using multiple mail accounts you can use a hook. For example with two mail accounts
+``` emacs-lisp
+(add-hook 'message-send-hook (lambda ()
+				 (let (from (message-fetch-field "from"))
+				   (if (string= from "$FULL_FROM_MAIL")
+				       (setq message-sendmail-extra-arguments '("send" "--quiet" "-t" "-C" "$FIRST_MAIL_DIR"))
+				     (setq message-sendmail-extra-arguments '("send" "--quiet" "-t" "-C" "$SECOND_MAIL_DIR"))))))
+```
+If using more than 2 accounts you can use cond instead of if
