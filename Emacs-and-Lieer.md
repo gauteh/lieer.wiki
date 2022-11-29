@@ -1,10 +1,10 @@
-To use Lieer with notmuch+[GNU Emacs](https://www.gnu.org/software/emacs/), start by following the general installation and configuration instructions. Then see below.
+To use Lieer with notmuch+[Emacs](https://www.gnu.org/software/emacs/), start by following the general installation and configuration instructions. Then see below.
 
 Feel free to edit this page and add any further customizations, tips and tricks that you use.
 
 ## Sending emails
 
-You can use the lieer as a stand-in for `sendmail` from GNU Emacs, which will allow you to send emails from notmuch as if they were sent directly from your GMail account. Add this to your [init file](https://www.gnu.org/software/emacs/manual/html_node/emacs/Init-File.html) (update file names to match your setup):
+You can use the lieer as a stand-in for `sendmail` from Emacs, which will allow you to send emails from notmuch as if they were sent directly from your GMail account. Add this to your [init file](https://www.gnu.org/software/emacs/manual/html_node/emacs/Init-File.html) (update file names to match your setup):
 
 ``` emacs-lisp
   (setq sendmail-program "gmi")
