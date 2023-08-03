@@ -26,3 +26,4 @@ Here is a table of user-reports of initial synchronization times as a function o
 |   224.068  | 6.9 GB | 4h 24m | No | No | No | | [#103/2019-03-01](https://github.com/gauteh/gmailieer/issues/103) |
 |    14.292  | 190 MB | 05:21 m | No | No | Yes | | v1.3 on 2022-11-01 |
 |  22,823    | 3.4G   | 13m07s | No | No | Yes | | v1.4 2023-06-04 |
+| 74,613 | 8.8G | ~15m | No | No | Yes | | v1.4 2023-08-03 |
